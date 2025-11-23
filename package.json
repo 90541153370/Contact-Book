@@ -1,0 +1,14 @@
+{
+  "name": "contact-book-vue",
+  "version": "1.0.0",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+},
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "vite": "^4.5.14",
+    "vue": "^3.5.24"
+  }
+}
